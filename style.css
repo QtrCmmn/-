@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 32px 80px;
+    background-color: #004F44;
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-size: 16px;
+}
+
+li {
+    cursor: pointer;
+}
+
+.logo {
+    height: 130px;
+    width: 130px;
+    margin: auto;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon,
+.burger {
+    background: transparent;
+    
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.burger {
+    display: none;
+    font-size: 26px;
+}
+
+main {
+    margin-top: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+
+.text {
+    flex: 1;
+    max-width: 460px;
+}
+
+h1 {
+    font-size: 64px;
+    line-height: 1.1;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 24px;
+}
+
+.text p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+    max-width: 380px;
+}
+
+.btn {
+    padding: 18px 36px;
+    font-size: 16px;
+    background-color: #fff;
+    color: #004F44;
+    cursor: pointer;
+}
+
+.garely {
+    display: flex;
+    gap: 16px;
+    flex: 1;
+    max-width: 720px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+.right {
+    display: flex;
+    flex: 1.7;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    background-color: #f4f6f5;
+}
+
+.gal_s {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.gal {
+    display: block;
+    width: 100%;
+    height: 496px; 
+    object-fit: cover;
+}
+
+.tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: #004F44;
+    color: #fff;
+    font-size: 13px;
+    padding: 7px 14px;
+    z-index: 2;
+}
+
+.big::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent 55%);
+    pointer-events: none;
+}
+
+.info {
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    bottom: 24px;
+    z-index: 2;
+}
+
+.info h2 {
+    font-size: 26px;
+    margin-bottom: 14px;
+}
+
+.more {
+    width: 100%;
+    padding: 13px 16px;
+    background-color: #fff;
+    color: #111;
+    
+    font-size: 14px;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    body {
+        padding: 32px 40px;
+    }
+
+    main {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 48px;
+    }
+
+    .garely {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .text {
+        max-width: 680px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 56px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 420px;
+        font-size: 22px;
+        padding: 20px 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 18px 36px;
+    }
+
+    ul,
+    .icons {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    main {
+        margin-top: 28px;
+        gap: 32px;
+    }
+
+    .garely,
+    .left {
+        gap: 10px;
+    }
+
+    .gal_s {
+        height: 120px;
+    }
+
+    .gal {
+        height: 250px;
+    }
+
+    .tag {
+        top: 8px;
+        left: 8px;
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+
+    .info {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .info h2 {
+        display: none;
+    }
+
+    .more {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .text {
+        width: 100%;
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        margin-bottom: 14px;
+    }
+
+    .text p {
+        font-size: 14px;
+        margin-bottom: 24px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: none;
+        font-size: 16px;
+        padding: 16px;
+    }
+}
